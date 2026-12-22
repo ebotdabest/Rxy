@@ -1,0 +1,7 @@
+public class Main
+{
+    static fn main()
+    {
+        Console.WriteLine("Hello world");
+    }
+}
